@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+coverage
+.git
+.gitignore
+*.md
+.DS_Store
+frontend/node_modules
+backend/node_modules
+frontend/coverage
+backend/coverage
